@@ -1,3 +1,5 @@
+/*
+package com.nuist.test9;
 
 import com.nuist.test3.Rent;
 import java.lang.reflect.InvocationHandler;
@@ -40,3 +42,4 @@ public final class $Proxy0 extends Proxy implements Rent {
             m0 = Class.forName("java.lang.Object").getMethod("hashCode");
     }
 }
+*/
